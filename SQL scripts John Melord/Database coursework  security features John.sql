@@ -58,8 +58,6 @@ FROM clients
 WHERE client_id = :p_client_id;
 
 -- Using bind variables ensures that even if a user enters '1=1',
--- Oracle searches for that literal value instead of executing it as SQL.
+-- Database searches for that literal value instead of executing it as SQL.
 -- As a result, the injection attempt fails.
 
---
--- END
